@@ -10,7 +10,7 @@ press platform. Each platform has two documents:
 Find your press below.
 
 ## Mark 7 Apex 10
-- [Quick Start]((https://github.com/BteamEngineering/AutoDrive/blob/main/quick-start/APEX10_Quick_Start_RevD.pdf))
+- [Quick Start](https://github.com/BteamEngineering/AutoDrive/blob/main/quick-start/APEX10_Quick_Start_RevD.pdf)
 
 ## Frankford Arsenal
 - [Quick Start](https://github.com/BteamEngineering/AutoDrive/blob/main/quick-start/FA10_QUICK_Start_RevC.pdf)
