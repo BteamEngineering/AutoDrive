@@ -1,11 +1,7 @@
 # Quick Start Guides
 
+**Quick Start** — unboxing, mounting, wiring, and first run. Start here.
 
-Start here if you are setting up a new AutoDrive system.
+This these guides will aid with the unboxing, prep, assembly, initial tunning and power on.
 
-These guides walk through basic setup and initial operation.
-
-Select your platform:
-- Dillon 1050 / 1100 / CP2000 ( RL1100_CP2000 Quick Start 2026)
-- Mark 7 Apex 10 (Apex Quick Start 2026.pdf)
-- Frankford Arsenal X-10
+Next Manual: [Operations Manual Link](https://github.com/BteamEngineering/AutoDrive/blob/main/MANUALS/AutoDrive_Operation_Manual_RevA.pdf)
